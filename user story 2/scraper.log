@@ -1,0 +1,177 @@
+2026-06-16 10:22:25,278 [INFO] ==================================================
+2026-06-16 10:22:25,279 [INFO] Employee Scraper — starting
+2026-06-16 10:22:25,279 [INFO] ==================================================
+2026-06-16 10:22:25,279 [INFO] Download attempt 1/3
+2026-06-16 10:22:28,162 [WARNING] Unknown content type 'application/octet-stream', assuming CSV
+2026-06-16 10:22:28,240 [INFO] File downloaded: employee_data_download.csv
+2026-06-16 10:22:28,244 [INFO] File extension detected: .csv
+2026-06-16 10:22:28,245 [INFO] Parsing file: employee_data_download.csv as csv
+2026-06-16 10:22:28,285 [INFO] Parsed 1000 rows, 9 columns
+2026-06-16 10:22:28,286 [INFO] Columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 10:22:28,289 [INFO] All required columns present.
+2026-06-16 10:22:28,298 [INFO] No missing values found.
+2026-06-16 10:22:28,298 [INFO] Loading 1000 rows into 'employees'...
+2026-06-16 10:22:28,320 [INFO] Data loaded successfully.
+2026-06-16 10:22:28,320 [INFO] Pipeline completed successfully
+2026-06-16 10:24:01,917 [INFO] ==================================================
+2026-06-16 10:24:01,917 [INFO] Running all 5 test cases with ACTUAL data...
+2026-06-16 10:24:01,918 [INFO] ==================================================
+2026-06-16 10:24:01,918 [INFO] Downloading actual employee file from Google Drive...
+2026-06-16 10:24:01,919 [INFO] Download attempt 1/3
+2026-06-16 10:24:04,356 [WARNING] Unknown content type 'application/octet-stream', assuming CSV
+2026-06-16 10:24:04,438 [INFO] File downloaded: C:\Users\User\AppData\Local\Temp\employee_real_test.csv
+2026-06-16 10:24:04,443 [INFO] File extension detected: .csv
+2026-06-16 10:24:04,443 [INFO] Parsing file: C:\Users\User\AppData\Local\Temp\employee_real_test.csv as csv
+2026-06-16 10:24:04,465 [INFO] Parsed 1000 rows, 9 columns
+2026-06-16 10:24:04,466 [INFO] Columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 10:24:04,466 [INFO] Real file ready: 1000 rows, 9 columns
+2026-06-16 10:24:04,466 [INFO] ==================================================
+2026-06-16 10:24:04,466 [INFO] TC-1: CSV file download 
+2026-06-16 10:24:04,467 [INFO]   File path : C:\Users\User\AppData\Local\Temp\employee_real_test.csv
+2026-06-16 10:24:04,467 [INFO]   File size : 113908 bytes
+2026-06-16 10:24:04,467 [INFO]   TC-1 PASSED
+2026-06-16 10:24:04,467 [INFO] TC-2: CSV file extraction 
+2026-06-16 10:24:04,467 [INFO]   Rows extracted    : 1000
+2026-06-16 10:24:04,468 [INFO]   Columns extracted : 9
+2026-06-16 10:24:04,468 [INFO]   Column names      : ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 10:24:04,468 [INFO]   TC-2 PASSED
+2026-06-16 10:24:04,468 [INFO] TC-3: File type validation 
+2026-06-16 10:24:04,468 [INFO]   Detected file type: csv
+2026-06-16 10:24:04,469 [INFO] File extension detected: .pdf
+2026-06-16 10:24:04,469 [ERROR] Unsupported file type: .pdf
+2026-06-16 10:24:04,469 [CRITICAL] ALERT: Unsupported file type: .pdf
+2026-06-16 10:24:04,469 [INFO]   TC-3 PASSED
+2026-06-16 10:24:04,469 [INFO] TC-4: Data structure validation 
+2026-06-16 10:24:04,473 [INFO] All required columns present.
+2026-06-16 10:24:04,477 [INFO] No missing values found.
+2026-06-16 10:24:04,477 [INFO]   All required columns present in real data - OK
+2026-06-16 10:24:04,489 [ERROR] Missing required columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 10:24:04,490 [CRITICAL] ALERT: Missing required columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 10:24:04,490 [INFO]   TC-4 PASSED
+2026-06-16 10:24:04,490 [INFO] TC-5: Missing data handling   
+2026-06-16 10:24:04,491 [INFO]   Total null values in real data: 0
+2026-06-16 10:24:04,492 [INFO]   No null values found in real data
+2026-06-16 10:24:04,492 [INFO] All required columns present.
+2026-06-16 10:24:04,494 [INFO] No missing values found.
+2026-06-16 10:24:04,494 [INFO]   TC-5 PASSED
+2026-06-16 10:24:04,494 [INFO] ==================================================
+2026-06-16 10:24:04,494 [INFO] Results: 5 passed | 0 failed | 5 total
+2026-06-16 10:24:04,494 [INFO] ==================================================
+2026-06-16 10:44:15,278 [INFO] ==================================================
+2026-06-16 10:44:15,278 [INFO] Employee Scraper — starting
+2026-06-16 10:44:15,278 [INFO] ==================================================
+2026-06-16 10:44:15,279 [INFO] Download attempt 1/3
+2026-06-16 10:44:17,709 [WARNING] Unknown content type 'application/octet-stream', assuming CSV
+2026-06-16 10:44:17,798 [INFO] File downloaded: employee_data_download.csv
+2026-06-16 10:44:17,803 [INFO] File extension detected: .csv
+2026-06-16 10:44:17,804 [INFO] Parsing file: employee_data_download.csv as csv
+2026-06-16 10:44:17,827 [INFO] Parsed 1000 rows, 9 columns
+2026-06-16 10:44:17,827 [INFO] Columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 10:44:17,829 [INFO] All required columns present.
+2026-06-16 10:44:17,834 [INFO] No missing values found.
+2026-06-16 10:44:17,835 [INFO] Loading 1000 rows into 'employees'...
+2026-06-16 10:44:17,867 [INFO] Data loaded successfully.
+2026-06-16 10:44:17,868 [INFO] Pipeline completed successfully
+2026-06-16 10:44:47,199 [INFO] ==================================================
+2026-06-16 10:44:47,200 [INFO] Running all 5 test cases with ACTUAL data...
+2026-06-16 10:44:47,200 [INFO] ==================================================
+2026-06-16 10:44:47,200 [INFO] Downloading actual employee file from Google Drive...
+2026-06-16 10:44:47,203 [INFO] Download attempt 1/3
+2026-06-16 10:44:49,633 [WARNING] Unknown content type 'application/octet-stream', assuming CSV
+2026-06-16 10:44:49,727 [INFO] File downloaded: C:\Users\User\AppData\Local\Temp\employee_real_test.csv
+2026-06-16 10:44:49,730 [INFO] File extension detected: .csv
+2026-06-16 10:44:49,730 [INFO] Parsing file: C:\Users\User\AppData\Local\Temp\employee_real_test.csv as csv
+2026-06-16 10:44:49,752 [INFO] Parsed 1000 rows, 9 columns
+2026-06-16 10:44:49,752 [INFO] Columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 10:44:49,752 [INFO] Real file ready: 1000 rows, 9 columns
+2026-06-16 10:44:49,753 [INFO] ==================================================
+2026-06-16 10:44:49,753 [INFO] TC-1: CSV file download 
+2026-06-16 10:44:49,753 [INFO]   File path : C:\Users\User\AppData\Local\Temp\employee_real_test.csv
+2026-06-16 10:44:49,753 [INFO]   File size : 113908 bytes
+2026-06-16 10:44:49,753 [INFO]   TC-1 PASSED
+2026-06-16 10:44:49,754 [INFO] TC-2: CSV file extraction 
+2026-06-16 10:44:49,754 [INFO]   Rows extracted    : 1000
+2026-06-16 10:44:49,754 [INFO]   Columns extracted : 9
+2026-06-16 10:44:49,754 [INFO]   Column names      : ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 10:44:49,754 [INFO]   TC-2 PASSED
+2026-06-16 10:44:49,755 [INFO] TC-3: File type validation 
+2026-06-16 10:44:49,755 [INFO]   Detected file type: csv
+2026-06-16 10:44:49,755 [INFO] File extension detected: .pdf
+2026-06-16 10:44:49,755 [ERROR] Unsupported file type: .pdf
+2026-06-16 10:44:49,755 [CRITICAL] ALERT: Unsupported file type: .pdf
+2026-06-16 10:44:49,756 [INFO]   TC-3 PASSED
+2026-06-16 10:44:49,756 [INFO] TC-4: Data structure validation 
+2026-06-16 10:44:49,758 [INFO] All required columns present.
+2026-06-16 10:44:49,762 [INFO] No missing values found.
+2026-06-16 10:44:49,762 [INFO]   All required columns present in real data - OK
+2026-06-16 10:44:49,763 [ERROR] Missing required columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 10:44:49,763 [CRITICAL] ALERT: Missing required columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 10:44:49,763 [INFO]   TC-4 PASSED
+2026-06-16 10:44:49,764 [INFO] TC-5: Missing data handling   
+2026-06-16 10:44:49,765 [INFO]   Total null values in real data: 0
+2026-06-16 10:44:49,765 [INFO]   No null values found in real data
+2026-06-16 10:44:49,765 [INFO] All required columns present.
+2026-06-16 10:44:49,767 [INFO] No missing values found.
+2026-06-16 10:44:49,767 [INFO]   TC-5 PASSED
+2026-06-16 10:44:49,767 [INFO] ==================================================
+2026-06-16 10:44:49,767 [INFO] Results: 5 passed | 0 failed | 5 total
+2026-06-16 10:44:49,768 [INFO] ==================================================
+2026-06-16 16:24:23,171 [INFO] ==================================================
+2026-06-16 16:24:23,172 [INFO] Employee Scraper — starting
+2026-06-16 16:24:23,173 [INFO] ==================================================
+2026-06-16 16:24:23,173 [INFO] Download attempt 1/3
+2026-06-16 16:24:25,377 [WARNING] Unknown content type 'application/octet-stream', assuming CSV
+2026-06-16 16:24:25,440 [INFO] File downloaded: employee_data_download.csv
+2026-06-16 16:24:25,443 [INFO] File extension detected: .csv
+2026-06-16 16:24:25,444 [INFO] Parsing file: employee_data_download.csv as csv
+2026-06-16 16:24:25,465 [INFO] Parsed 1000 rows, 9 columns
+2026-06-16 16:24:25,466 [INFO] Columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 16:24:25,469 [INFO] All required columns present.
+2026-06-16 16:24:25,473 [INFO] No missing values found.
+2026-06-16 16:24:25,473 [INFO] Loading 1000 rows into 'employees'...
+2026-06-16 16:24:25,498 [INFO] Data loaded successfully.
+2026-06-16 16:24:25,498 [INFO] Pipeline completed successfully
+2026-06-16 16:25:06,202 [INFO] ==================================================
+2026-06-16 16:25:06,202 [INFO] Running all 5 test cases with ACTUAL data...
+2026-06-16 16:25:06,202 [INFO] ==================================================
+2026-06-16 16:25:06,202 [INFO] Downloading actual employee file from Google Drive...
+2026-06-16 16:25:06,204 [INFO] Download attempt 1/3
+2026-06-16 16:25:08,524 [WARNING] Unknown content type 'application/octet-stream', assuming CSV
+2026-06-16 16:25:08,613 [INFO] File downloaded: C:\Users\User\AppData\Local\Temp\employee_real_test.csv
+2026-06-16 16:25:08,617 [INFO] File extension detected: .csv
+2026-06-16 16:25:08,617 [INFO] Parsing file: C:\Users\User\AppData\Local\Temp\employee_real_test.csv as csv
+2026-06-16 16:25:08,639 [INFO] Parsed 1000 rows, 9 columns
+2026-06-16 16:25:08,640 [INFO] Columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 16:25:08,640 [INFO] Real file ready: 1000 rows, 9 columns
+2026-06-16 16:25:08,640 [INFO] ==================================================
+2026-06-16 16:25:08,640 [INFO] TC-1: CSV file download 
+2026-06-16 16:25:08,641 [INFO]   File path : C:\Users\User\AppData\Local\Temp\employee_real_test.csv
+2026-06-16 16:25:08,641 [INFO]   File size : 113908 bytes
+2026-06-16 16:25:08,641 [INFO]   TC-1 PASSED
+2026-06-16 16:25:08,641 [INFO] TC-2: CSV file extraction 
+2026-06-16 16:25:08,641 [INFO]   Rows extracted    : 1000
+2026-06-16 16:25:08,641 [INFO]   Columns extracted : 9
+2026-06-16 16:25:08,641 [INFO]   Column names      : ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 16:25:08,642 [INFO]   TC-2 PASSED
+2026-06-16 16:25:08,642 [INFO] TC-3: File type validation 
+2026-06-16 16:25:08,642 [INFO]   Detected file type: csv
+2026-06-16 16:25:08,643 [INFO] File extension detected: .pdf
+2026-06-16 16:25:08,643 [ERROR] Unsupported file type: .pdf
+2026-06-16 16:25:08,643 [CRITICAL] ALERT: Unsupported file type: .pdf
+2026-06-16 16:25:08,643 [INFO]   TC-3 PASSED
+2026-06-16 16:25:08,644 [INFO] TC-4: Data structure validation 
+2026-06-16 16:25:08,646 [INFO] All required columns present.
+2026-06-16 16:25:08,650 [INFO] No missing values found.
+2026-06-16 16:25:08,650 [INFO]   All required columns present in real data - OK
+2026-06-16 16:25:08,652 [ERROR] Missing required columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 16:25:08,652 [CRITICAL] ALERT: Missing required columns: ['Index', 'User Id', 'First Name', 'Last Name', 'Sex', 'Email', 'Phone', 'Date of birth', 'Job Title']
+2026-06-16 16:25:08,652 [INFO]   TC-4 PASSED
+2026-06-16 16:25:08,653 [INFO] TC-5: Missing data handling   
+2026-06-16 16:25:08,654 [INFO]   Total null values in real data: 0
+2026-06-16 16:25:08,654 [INFO]   No null values found in real data
+2026-06-16 16:25:08,655 [INFO] All required columns present.
+2026-06-16 16:25:08,656 [INFO] No missing values found.
+2026-06-16 16:25:08,656 [INFO]   TC-5 PASSED
+2026-06-16 16:25:08,657 [INFO] ==================================================
+2026-06-16 16:25:08,657 [INFO] Results: 5 passed | 0 failed | 5 total
+2026-06-16 16:25:08,657 [INFO] ==================================================
